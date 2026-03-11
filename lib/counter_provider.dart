@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
 class CounterProvider extends ChangeNotifier{
+
+
   int _counter = 0;
   ///List<Map>
   ///add
@@ -8,7 +10,7 @@ class CounterProvider extends ChangeNotifier{
   ///delete
 
   ///get data
-  ///Database -> Notes
+  ///Database -> Notes2
 
   ///getter
   int getCount() => _counter;

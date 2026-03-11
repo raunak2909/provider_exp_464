@@ -1,12 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:provider_exp_464/counter_provider.dart';
+import 'package:provider_exp_464/list_page.dart';
+import 'package:provider_exp_464/list_provider.dart';
 import 'package:provider_exp_464/second_page.dart';
 
 void main() {
   runApp(
     ChangeNotifierProvider(
-      create: (context) => CounterProvider(),
+      create: (context) => ListProvider(),
       child: MyApp(),
     ),
   );
@@ -23,7 +25,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: MyHomePage(),
+      home: ListPage(),
     );
   }
 }
